@@ -6,9 +6,7 @@ import sys
 # =========================
 # KONFIGURACJA SWITCHA
 # =========================
-#host = "10.0.0.101"       # IP switcha
-#username = "admin"
-#password = "passw0rd!"
+
 
 host = sys.argv[1]
 username = sys.argv[2]
